@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Sambal Teri Landing Page"
+version = "1.0.0"
+id = "artifacts/sambal-teri"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25842
+
+[services.development]
+run = "pnpm --filter @workspace/sambal-teri run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sambal-teri", "run", "build" ]
+publicDir = "artifacts/sambal-teri/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25842"
+BASE_PATH = "/"

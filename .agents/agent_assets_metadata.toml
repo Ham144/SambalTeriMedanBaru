@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "UZhHKeJXF91JIHNWSZzB2"
+uri = "file://attached_assets/hero.png"
+type = "image"
+title = "Hero jar of sambal teri"
+
+[[generated]]
+id = "RIFPD-EZcEosR48D4sApD"
+uri = "file://attached_assets/flatlay.png"
+type = "image"
+title = "Flatlay of sambal jars"
+
+[[generated]]
+id = "Y4z3FJZOOVK1doTVVY8X8"
+uri = "file://attached_assets/proses.png"
+type = "image"
+title = "Stirring sambal in wok"
+
+[[generated]]
+id = "n60qLPbepvwgr26u-FK8x"
+uri = "file://attached_assets/texture.png"
+type = "image"
+title = "Macro texture of sambal"
+
+[[generated]]
+id = "huvksi9Rxz0AR5NEuocYl"
+uri = "file://attached_assets/bundle_1.png"
+type = "image"
+title = "1 bottle sambal teri"
+
+[[generated]]
+id = "ox7NoaJvUVhir9DrI0fAm"
+uri = "file://attached_assets/bundle_2.png"
+type = "image"
+title = "2 bottles sambal teri"
+
+[[generated]]
+id = "3UrSwvJC6IwKCZvHbN0Ev"
+uri = "file://attached_assets/bundle_3.png"
+type = "image"
+title = "3 bottles sambal teri"
