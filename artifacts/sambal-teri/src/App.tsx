@@ -34,9 +34,9 @@ const bundles = [
     id: "single",
     label: "1 Botol",
     qty: 1,
-    price: 45000,
-    originalPrice: 55000,
-    perBottle: 45000,
+    price: 39000,
+    originalPrice: 45000,
+    perBottle: 39000,
     badge: null as string | null,
     desc: "Coba rasa otentik untuk makan praktis.",
     highlight: false,
@@ -46,9 +46,9 @@ const bundles = [
     id: "double",
     label: "2 Botol",
     qty: 2,
-    price: 79000,
-    originalPrice: 90000,
-    perBottle: 39500,
+    price: 75000,
+    originalPrice: 85000,
+    perBottle: 37500,
     badge: "TERLARIS",
     desc: "Lebih hemat, pas untuk lauk keluarga.",
     highlight: true,
@@ -59,7 +59,7 @@ const bundles = [
     label: "3 Botol",
     qty: 3,
     price: 109000,
-    originalPrice: 135000,
+    originalPrice: 125000,
     perBottle: 36333,
     badge: "HEMAT MAKSIMAL",
     desc: "Stok aman, harga per botol termurah.",
@@ -222,8 +222,8 @@ export default function App() {
           <div className="flex-1 min-w-0">
             <p className="text-[11px] text-muted-foreground leading-none mb-0.5">Paket 2 Botol (Terlaris)</p>
             <div className="flex items-baseline gap-1.5">
-              <span className="font-bold text-base text-foreground">Rp 79.000</span>
-              <span className="text-muted-foreground line-through text-xs">Rp 90.000</span>
+              <span className="font-bold text-base text-foreground">Rp 75.000</span>
+              <span className="text-muted-foreground line-through text-xs">Rp 85.000</span>
             </div>
           </div>
           <motion.button
